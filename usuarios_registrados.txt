@@ -1,0 +1,173 @@
+===========================================
+   USUARIOS REGISTRADOS EN EL SISTEMA
+===========================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Christopher Villon
+Email:               cjvillon@uce.edu.ec
+Contraseña:          *********
+Cédula:              2400173999
+Teléfono:            0979476458
+Fecha Nacimiento:    22/02/2006
+Género:              Masculino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Carmen Peralta
+Email:               carmen@gmail.com
+Contraseña:          **********
+Cédula:              0922471743
+Teléfono:            0962793516
+Fecha Nacimiento:    15/11/1983
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Miryam Miranda
+Email:               miryammiranda28@gmail.com
+Contraseña:          *************
+Cédula:              0605569086
+Teléfono:            0999034455
+Fecha Nacimiento:    14/12/2005
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Jayden Obando
+Email:               jaydenobando314@gmail.com
+Contraseña:          ***********
+Cédula:              1750870899
+Teléfono:            0967838552
+Fecha Nacimiento:    24/02/2005
+Género:              Masculino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Ana Cabeza
+Email:               jasca1315@gmail.com
+Contraseña:          **********
+Cédula:              0803403864
+Teléfono:            0986034369
+Fecha Nacimiento:    18/10/2003
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Erick Oña
+Email:               erick.mejia1122@gmail.com
+Contraseña:          ********
+Cédula:              1754865549
+Teléfono:            0993781224
+Fecha Nacimiento:    11/02/2006
+Género:              Masculino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Marjorie Sarango
+Email:               marjoriesaran@gmail.com
+Contraseña:          *********
+Cédula:              1754508503
+Teléfono:            0987145503
+Fecha Nacimiento:    10/01/2006
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Nayeli Sarango
+Email:               nayelisar2001@gmail.com
+Contraseña:          ***********
+Cédula:              1754508545
+Teléfono:            0987634523
+Fecha Nacimiento:    07/03/2001
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Fernando Sarango
+Email:               fernandosarango1977@gmail.com
+Contraseña:          *************
+Cédula:              2100116611
+Teléfono:            0989654734
+Fecha Nacimiento:    18/08/1977
+Género:              Masculino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Maria Olga Condor
+Email:               mariaolga1977@gmail.com
+Contraseña:          **********
+Cédula:              1716233125
+Teléfono:            0967587635
+Fecha Nacimiento:    05/11/1977
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Angeles Mite
+Email:               angelesmite81@gmail.com
+Contraseña:          **********
+Cédula:              2450800269
+Teléfono:            0990726339
+Fecha Nacimiento:    01/11/2006
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Emilia Varga
+Email:               emiliavargas@gmail.com
+Contraseña:          ************
+Cédula:              1727382820
+Teléfono:            0996498100
+Fecha Nacimiento:    13/01/2006
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Melanie Pacheco
+Email:               maleniepacheco@gmail.com
+Contraseña:          **************
+Cédula:              2450843285
+Teléfono:            0983682444
+Fecha Nacimiento:    29/09/2006
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Nancy De la O
+Email:               nancydelao@gmail.com
+Contraseña:          **********
+Cédula:              0926759077
+Teléfono:            0994788936
+Fecha Nacimiento:    27/05/1987
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Vicente Villon
+Email:               vicente@gmail.com
+Contraseña:          *************
+Cédula:              0919714352
+Teléfono:            0989980970
+Fecha Nacimiento:    09/08/1980
+Género:              Masculino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Samanta Tuqueres
+Email:               samantatuqueres@gmail.com
+Contraseña:          *********
+Cédula:              2300330673
+Teléfono:            0989019761
+Fecha Nacimiento:    24/01/2006
+Género:              Femenino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     Josue Toledo
+Email:               josuetoledo@gmail.com
+Contraseña:          ***********
+Cédula:              2400463465
+Teléfono:            0960696014
+Fecha Nacimiento:    29/06/2006
+Género:              Masculino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Nombre Completo:     William Mendez
+Email:               williammendez@gmail.com
+Contraseña:          *************
+Cédula:              1004171862
+Teléfono:            0969566256
+Fecha Nacimiento:    29/09/2005
+Género:              Masculino
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Total de usuarios registrados: 18
+
+Archivo generado el: 15/04/2026 12:11:19
+
+NOTA: Las contraseñas están ocultas por seguridad.
